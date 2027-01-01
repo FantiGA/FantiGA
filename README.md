@@ -4,13 +4,13 @@
 
 This is Frankie Wu Jun.
 
-I am a Chinese person. I currently live in Japan. I am a Christian ✝️.
+I'm Chinese, currently based in China, and have previously lived and worked in Japan. I'm a Christian ✝️.
 
-👨🏻‍💻 Full-stack (Front-end focused) Engineer / 📷 Photographer / 🎨 Designer /
+👨🏻‍💻 Senior Full-stack Engineer / 📷 Photographer / 🎨 Designer /
 🍵 Matcha / 🍣 Sushi / 🍜 Ramen / Sashimi /
 ⛷ Skiing / 🚗 Road trips /  Apple fan
 
-Since completing my first personal homepage in the millennium, I have had over 20 years of full-stack development experience.
+Since building my first personal homepage in 2000, I've gained over 20 years of software engineering experience, spanning full-stack development, engineering and product leadership, and technology entrepreneurship.
 
 ![](https://visitor-badge.laobi.icu/badge?page_id=fantiga) [![standard-readme compliant](https://img.shields.io/badge/standard--readme-OK-green.svg?style=flat)](https://github.com/RichardLitt/standard-readme)
 
@@ -45,10 +45,10 @@ Since completing my first personal homepage in the millennium, I have had over 2
 
 I'm currently focused on:
 
-- 🤖 AI-powered applications
+- 🤖 AI-assisted software engineering and delivery
+- 🌐 Multilingual SaaS and e-commerce
 - ✝️ Digital tools for churches
 - ♿ Accessibility solutions
-- 🌐 Modern web applications
 
 Meanwhile, I'm always open to opportunities where great products and great engineering come together.
 
@@ -60,13 +60,13 @@ Meanwhile, I'm always open to opportunities where great products and great engin
 
 ## 👯 Looking for Collaborations
 
-I'm always happy to collaborate on meaningful products, open source, AI, accessibility, and FaithTech.
+I'm always happy to collaborate on meaningful products, open source, AI-assisted software delivery, accessibility, and FaithTech.
 
 ## 🛠 My Toolbox
 
 ### 🤖 AI
 
-- **Assistants:** Cursor, ChatGPT, Claude, Gemini, GitHub Copilot
+- **Assistants:** Cursor, ChatGPT, Claude, Gemini, GitHub Copilot, Codex, Grok Build
 - **Development:** OpenSpec, MCP, OpenAI API, Anthropic API
 
 <!-- ### Development -->
@@ -79,15 +79,13 @@ I'm always happy to collaborate on meaningful products, open source, AI, accessi
 - JavaScript
 - Python
 - PHP
-- Go
-- Dart
 
 #### Frameworks
 
+- Node.js
 - React
 - Next.js
 - Vue.js
-- Flutter
 - NestJS
 - Django
 
@@ -98,11 +96,16 @@ I'm always happy to collaborate on meaningful products, open source, AI, accessi
 - SQLite
 - MariaDB
 - Microsoft SQL Server
+- Turso/libSQL
+- Prisma
+- Drizzle ORM
 
 #### Build Tools
 
 - ESLint
 - Webpack
+- Vitest
+- pnpm
 
 #### Version Control
 
@@ -144,6 +147,9 @@ I'm always happy to collaborate on meaningful products, open source, AI, accessi
 - Docker
 - Synology
 - Cloudflare
+- Azure
+- Vercel
+- Stripe
 - TP-Link
 
 <!-- ### Creative -->

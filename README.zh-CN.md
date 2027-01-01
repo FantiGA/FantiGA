@@ -4,13 +4,13 @@
 
 我叫吴军。
 
-中国人，现居日本，基督徒 ✝️。
+中国人，现居中国，曾在日本生活和工作，基督徒 ✝️。
 
-👨🏻‍💻 全栈（偏前端）工程师 / 📷 摄影师 / 🎨 设计师 /
+👨🏻‍💻 资深全栈工程师 / 📷 摄影师 / 🎨 设计师 /
 🍵 抹茶 / 🍣 寿司 / 🍜 拉面 / 刺身 /
 ⛷ 滑雪 / 🚗 自驾旅行 /  苹果粉
 
-从千禧年完成第一个个人主页起，已有超过 20 年的全栈开发经验。
+从千禧年完成第一个个人主页起，已有超过 20 年的软件工程经验，涵盖全栈开发、技术团队与产品研发管理，以及技术创业。
 
 ![](https://visitor-badge.laobi.icu/badge?page_id=fantiga) [![standard-readme compliant](https://img.shields.io/badge/standard--readme-OK-green.svg?style=flat)](https://github.com/RichardLitt/standard-readme)
 
@@ -45,10 +45,10 @@
 
 目前专注于：
 
-- 🤖 AI 驱动应用
+- 🤖 AI 辅助软件工程与交付
+- 🌐 多语言 SaaS 与电商
 - ✝️ 教会数字化工具
 - ♿ 无障碍解决方案
-- 🌐 现代 Web 应用
 
 同时，我也对优秀产品与优秀工程相结合的机会保持开放。
 
@@ -60,13 +60,13 @@
 
 ## 👯 寻找合作
 
-欢迎就有意义的产品、开源、AI、无障碍和 FaithTech 展开合作。
+欢迎就有意义的产品、开源、AI 辅助交付、无障碍和 FaithTech 展开合作。
 
 ## 🛠 工具箱
 
 ### 🤖 AI
 
-- **助手：** Cursor、ChatGPT、Claude、Gemini、GitHub Copilot
+- **助手：** Cursor、ChatGPT、Claude、Gemini、GitHub Copilot、Codex、Grok Build
 - **开发：** OpenSpec、MCP、OpenAI API、Anthropic API
 
 <!-- ### Development -->
@@ -79,15 +79,13 @@
 - JavaScript
 - Python
 - PHP
-- Go
-- Dart
 
 #### 框架
 
+- Node.js
 - React
 - Next.js
 - Vue.js
-- Flutter
 - NestJS
 - Django
 
@@ -98,11 +96,16 @@
 - SQLite
 - MariaDB
 - Microsoft SQL Server
+- Turso/libSQL
+- Prisma
+- Drizzle ORM
 
 #### 构建工具
 
 - ESLint
 - Webpack
+- Vitest
+- pnpm
 
 #### 版本控制
 
@@ -144,6 +147,9 @@
 - Docker
 - Synology
 - Cloudflare
+- Azure
+- Vercel
+- Stripe
 - TP-Link
 
 <!-- ### Creative -->

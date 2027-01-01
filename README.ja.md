@@ -2,15 +2,15 @@
 
 [English](README.md) | **日本語** | [简体中文](README.zh-CN.md)
 
-私の名前は吴军（Jun Wu）です。
+私の名前はウー ジュン（Wu Jun）です。
 
-中国人です。現在、日本に住んでいます。クリスチャン ✝️ です。
+中国人です。現在は中国に住んでおり、以前は日本で生活し、働いていました。クリスチャン ✝️ です。
 
-👨🏻‍💻 フルスタック（フロントエンド寄り）エンジニア / 📷 フォトグラファー / 🎨 デザイナー /
+👨🏻‍💻 シニアフルスタックエンジニア / 📷 フォトグラファー / 🎨 デザイナー /
 🍵 抹茶 / 🍣 寿司 / 🍜 ラーメン / 刺身 /
 ⛷ スキー / 🚗 ロードトリップ /  Apple ファン
 
-2000 年代に最初の個人ホームページを作成して以来、20 年以上のフルスタック開発経験を積んできました。
+2000 年に初めて個人ホームページを作成して以来、20 年以上にわたり、フルスタック開発、技術チームやプロダクト開発のマネジメント、技術を軸とした起業に携わってきました。
 
 ![](https://visitor-badge.laobi.icu/badge?page_id=fantiga) [![standard-readme compliant](https://img.shields.io/badge/standard--readme-OK-green.svg?style=flat)](https://github.com/RichardLitt/standard-readme)
 
@@ -45,10 +45,10 @@
 
 現在、以下に注力しています：
 
-- 🤖 AI 駆動アプリケーション
+- 🤖 AI を活用したソフトウェアエンジニアリングとデリバリー
+- 🌐 多言語 SaaS と E コマース
 - ✝️ 教会向けデジタルツール
 - ♿ アクセシビリティソリューション
-- 🌐 モダン Web アプリケーション
 
 また、優れたプロダクトと優れたエンジニアリングが融合する機会には、常にオープンです。
 
@@ -60,13 +60,13 @@
 
 ## 👯 協力を探しています
 
-意味のあるプロダクト、オープンソース、AI、アクセシビリティ、FaithTech について、いつでも協力を歓迎します。
+意味のあるプロダクト、オープンソース、AI を活用したデリバリー、アクセシビリティ、FaithTech について、いつでも協力を歓迎します。
 
 ## 🛠 ツールボックス
 
 ### 🤖 AI
 
-- **アシスタント:** Cursor, ChatGPT, Claude, Gemini, GitHub Copilot
+- **アシスタント:** Cursor, ChatGPT, Claude, Gemini, GitHub Copilot, Codex, Grok Build
 - **開発:** OpenSpec, MCP, OpenAI API, Anthropic API
 
 <!-- ### Development -->
@@ -79,15 +79,13 @@
 - JavaScript
 - Python
 - PHP
-- Go
-- Dart
 
 #### フレームワーク
 
+- Node.js
 - React
 - Next.js
 - Vue.js
-- Flutter
 - NestJS
 - Django
 
@@ -98,11 +96,16 @@
 - SQLite
 - MariaDB
 - Microsoft SQL Server
+- Turso/libSQL
+- Prisma
+- Drizzle ORM
 
 #### ビルドツール
 
 - ESLint
 - Webpack
+- Vitest
+- pnpm
 
 #### バージョン管理
 
@@ -144,6 +147,9 @@
 - Docker
 - Synology
 - Cloudflare
+- Azure
+- Vercel
+- Stripe
 - TP-Link
 
 <!-- ### Creative -->
